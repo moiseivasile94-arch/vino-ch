@@ -1,0 +1,14 @@
+{
+  "name": "vino-ch",
+  "version": "0.1.0",
+  "description": "Small, dependency-free wine-cellar calculations for small wineries: molecular SO2, sulphite additions, Swiss/EU legal limits.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "vitest run" },
+  "keywords": ["wine", "winery", "enology", "so2", "sulphites", "switzerland", "oenology"],
+  "author": "Vasile Moisei",
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.6.0", "vitest": "^2.1.0" }
+}
