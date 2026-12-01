@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { bottlesFromVolume, checkLegalLimits, freeSo2ForMolecular, maxTotalSo2, maxVolatileAcidity, metabisulphiteAddition, quantityForDose, so2FromDose, so2Molecular } from "./index";
+import { bottlesFromVolume, checkLegalLimits, freeSo2ForMolecular, maxTotalSo2, maxVolatileAcidity, metabisulphiteAddition, quantityForDose, so2FromDose, so2Molecular } from "./so2";
 
 describe("SO2", () => {
   it("molecular SO2 from free SO2 and pH", () => {
