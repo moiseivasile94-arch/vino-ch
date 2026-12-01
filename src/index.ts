@@ -4,3 +4,4 @@
  */
 export * from "./so2";
 export * from "./sugar";
+export * from "./blend";
